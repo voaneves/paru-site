@@ -25,6 +25,8 @@ jobs:
           node-version: 22
           cache: npm
 
+      - run: npm install -g npm@12.2.3
+
       - name: Instalar dependências
         run: npm ci
 
